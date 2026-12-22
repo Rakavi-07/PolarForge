@@ -4,6 +4,7 @@
 
 Built for Smart India Hackathon 2026 — Problem **SIH26062** · Team **Polar Forge**
 
+
 ## Quick Start
 
 ### 1. Backend (FastAPI + SQLite)
